@@ -6,7 +6,7 @@
   />
 
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Backend+infrastructure;Developer+tooling;AI+systems+%26+security;Go+%20%7C%20+Rust+%20%7C%20+TypeScript"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Backend+infrastructure;Developer+tooling;AI+systems+%26+security;Go%20%7C%20Rust%20%7C%20TypeScript"
     alt="Backend infrastructure · Developer tooling · AI systems and security · Go, Rust and TypeScript"
   />
 
