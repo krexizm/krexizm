@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="A sleeping cat. Thanks for stopping by"><title>A sleeping cat. Thanks for stopping by</title><style>text{font-family:ui-rounded,'SF Pro Rounded','Nunito','Varela Round','Segoe UI',Helvetica,Arial,sans-serif;font-weight:800}
+.z{opacity:0;animation:z 3.6s infinite}@keyframes z{20%{opacity:1}100%{opacity:0;transform:translate(26px,-48px)}}
+.b{transform-origin:450px 140px;animation:br 3.6s ease-in-out infinite}@keyframes br{50%{transform:scale(1.03,1.06)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="900" height="180" rx="28" fill="#FFF1F6"/>
+<g class="b"><ellipse cx="462" cy="112" rx="78" ry="32" fill="#FFC196"/>
+<path d="M392 92L388 60L416 78ZM448 80L468 58L472 94Z" fill="#FFC196" stroke="#FFC196" stroke-width="6" stroke-linejoin="round"/>
+<ellipse cx="428" cy="108" rx="44" ry="34" fill="#FFC196"/>
+<path d="M405 106q8 7 16 0M436 106q8 7 16 0M421 119q4 5 8 0q4 5 8 0" fill="none" stroke="#3A2A45" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M535 115C545 150 480 148 446 138" fill="none" stroke="#FFC196" stroke-width="15" stroke-linecap="round"/></g><text class="z" style="animation-delay:0.0s" x="492" y="80" font-size="18" fill="#1F8A66">z</text><text class="z" style="animation-delay:1.2s" x="498" y="80" font-size="23" fill="#1F8A66">z</text><text class="z" style="animation-delay:2.4s" x="504" y="80" font-size="28" fill="#1F8A66">z</text>
+<text x="450" y="168" text-anchor="middle" font-size="16" fill="#75648F">thanks for stopping by</text></svg>

@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="146" height="36" viewBox="0 0 146 36" role="img" aria-labelledby="title">
-  <title id="title">Email — Contact</title>
-  <rect x="0.5" y="0.5" width="145" height="35" rx="8" fill="#161B22" stroke="#30363D"/>
-  <g fill="none" stroke="#58A6FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="9.5" y="11" width="18" height="14" rx="2.3"/>
-    <path d="m10.5 12 8 6.3 8-6.3"/>
-  </g>
-  <text x="36" y="22.5" fill="#F0F6FC" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="600">Email</text>
-  <text x="78" y="22.5" fill="#8B949E" font-family="Arial,Helvetica,sans-serif" font-size="11.5">Contact</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="44" viewBox="0 0 170 44" role="img" aria-label="Email me"><title>Email me</title><style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="170" height="44" rx="22" fill="#FFB59E"/><g fill="none" stroke="#3A2A45" stroke-width="2" stroke-linejoin="round"><rect x="17" y="15" width="20" height="14" rx="3"/><path d="m18 16 9 7 9-7"/></g><text x="48" y="28" font-family="ui-rounded,'SF Pro Rounded','Nunito','Varela Round','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#3A2A45">Email <tspan font-weight="500">me</tspan></text></svg>

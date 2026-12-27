@@ -1,54 +1,50 @@
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:1F6FEB&height=210&section=header&text=Krex381&fontSize=58&fontColor=F0F6FC&fontAlignY=36&desc=Junior%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn"
-    width="100%"
-    alt="Krex381 — Junior Full Stack Developer"
-  />
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Backend+infrastructure;Developer+tooling;AI+systems+%26+security;Go%20%7C%20Rust%20%7C%20TypeScript"
-    alt="Backend infrastructure · Developer tooling · AI systems and security · Go, Rust and TypeScript"
-  />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Hi, I'm Krex381, a junior full stack developer into backend infrastructure, developer tooling, AI systems and security, with Go, Rust and TypeScript">
+</picture>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=krexizm&label=PROFILE%20VIEWS&color=1F6FEB&style=for-the-badge" alt="Profile views" />
-  </p>
+<p>
+  <a href="https://krexizm.cc"><img src="./assets/portfolio-badge.svg" alt="Portfolio: krexizm.cc" height="44"></a>
+  <a href="mailto:me@krexizm.cc"><img src="./assets/email-badge.svg" alt="Email me" height="44"></a>
+</p>
 
-  <p>
-    <a href="https://krexizm.cc"><img src="./assets/portfolio-badge.svg" alt="Portfolio — krexizm.cc" height="36" /></a>
-    <a href="mailto:me@krexizm.cc"><img src="./assets/email-badge.svg" alt="Email — Contact" height="36" /></a>
-  </p>
+<img src="https://komarev.com/ghpvc/?username=krexizm&label=visitors&color=ff9ec4&style=flat-square" alt="Profile views">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/paws-dark.svg">
+  <img src="./assets/paws-light.svg" width="100%" alt="">
+</picture>
+
 </div>
 
----
+## 🐾 About me
 
-## 👋 About
+I'm a passionate **junior full stack developer**.
 
-A passionate **Junior Full Stack Developer**.
+- 🔭 Currently working on: nothing (very busy doing it)
+- 💬 Ask me about: backend infrastructure, developer tooling, AI systems and security
+- 📫 Reach me: [me@krexizm.cc](mailto:me@krexizm.cc)
 
-| | |
-|:--|:--|
-| 🔭 **Currently working on** | Nothing |
-| 🌱 **Currently learning** | Assembly |
-| 💬 **Ask me about** | Software engineering focused on backend infrastructure, developer tooling, AI systems and security. |
-| 📫 **Email** | [me@krexizm.cc](mailto:me@krexizm.cc) |
-| 👨‍💻 **Portfolio** | [krexizm.cc](https://krexizm.cc) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/asm-dark.svg">
+  <img src="./assets/asm-light.svg" width="100%" alt="Currently learning Assembly: x86-64 code that writes meow">
+</picture>
 
-## 🌐 Connect
+<details>
+<summary><b>🐱 pet the cat</b></summary>
+<br>
 
-<div align="center">
-  <a href="https://github.com/krexizm" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://instagram.com/krexizm" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://twitter.com/Krex381" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-</div>
+```
+ /\_/\
+( ^.^ )  purrrr... segmentation fault (happily)
+ > ♡ <
+```
 
-## 🧰 Languages & Tools
+</details>
+
+## 🧶 My toy box
 
 ### Languages
 
@@ -95,17 +91,7 @@ A passionate **Junior Full Stack Developer**.
   <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=photoshop" alt="Adobe Photoshop" width="42" height="42" /></a>
 </div>
 
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://gitshine.com/trophy?username=krexizm&theme=onestar&no-frame=true&no-bg=true&margin-w=8" alt="Krexizm's GitHub trophies" width="100%" />
-  </a>
-</div>
-
-## 📊 GitHub Statistics
+## 📊 Little numbers
 
 <div align="center">
   <a href="https://github.com/krexizm">
@@ -118,10 +104,46 @@ A passionate **Junior Full Stack Developer**.
   <a href="https://github.com/krexizm/krexizm/actions/workflows/streak-stats.yml"><img src="./profile/streak.svg" alt="Krexizm's GitHub contribution streak" /></a>
 </div>
 
+<details>
+<summary><b>🏆 open the trophy shelf</b></summary>
+<br>
+
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,55:161B22,100:0D1117&height=110&section=footer"
-    width="100%"
-    alt=""
-  />
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://gitshine.com/trophy?username=krexizm&theme=onestar&no-frame=true&no-bg=true&margin-w=8" alt="Krexizm's GitHub trophies" width="100%" />
+  </a>
+</div>
+
+</details>
+
+## 🐍 Snack time
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+  <img src="./profile/snake.svg" width="100%" alt="A snake eating my contribution graph">
+</picture>
+</div>
+
+## 💌 Say hi
+
+<div align="center">
+  <a href="https://github.com/krexizm" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/krexizm" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://twitter.com/Krex381" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+  </a>
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="A sleeping cat. Thanks for stopping by">
+</picture>
+
 </div>

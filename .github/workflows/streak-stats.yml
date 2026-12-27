@@ -22,7 +22,7 @@ jobs:
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd
         with:
           options: >-
-            user=${{ github.repository_owner }}&theme=github-dark-blue&hide_border=true
+            user=${{ github.repository_owner }}&theme=dark&hide_border=true&border_radius=14&background=1C1836&ring=FF9EC4&fire=FFB59E&currStreakNum=F7F1FF&sideNums=F7F1FF&currStreakLabel=9FE8C6&sideLabels=BDB2E3&dates=BDB2E3&stroke=453B7A
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
