@@ -101,7 +101,7 @@ A passionate **Junior Full Stack Developer**.
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=krexizm&theme=onestar&no-frame=true&no-bg=true&margin-w=8" alt="Krexizm's GitHub trophies" width="100%" />
+    <img src="https://gitshine.com/trophy?username=krexizm&theme=onestar&no-frame=true&no-bg=true&margin-w=8" alt="Krexizm's GitHub trophies" width="100%" />
   </a>
 </div>
 
@@ -109,13 +109,13 @@ A passionate **Junior Full Stack Developer**.
 
 <div align="center">
   <a href="https://github.com/krexizm">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=krexizm&show_icons=true&locale=en&theme=github_dark&hide_border=true" alt="Krexizm's GitHub statistics" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=krexizm&show_icons=true&locale=en&theme=github_dark&hide_border=true" alt="Krexizm's GitHub statistics" />
   </a>
   <a href="https://github.com/krexizm">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=krexizm&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="Krexizm's most used languages" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=krexizm&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="Krexizm's most used languages" />
   </a>
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krexizm&theme=github-dark-blue&hide_border=true" alt="Krexizm's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=krexizm&theme=github-dark-blue&hide_border=true" alt="Krexizm's GitHub contribution streak" />
 </div>
 
 <div align="center">
