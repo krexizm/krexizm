@@ -39,4 +39,5 @@ jobs:
           fi
 
           git commit -m "docs: update GitHub streak card"
+          git pull --rebase origin main
           git push
