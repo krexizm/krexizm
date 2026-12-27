@@ -10,6 +10,6 @@ Some things I've made:
 - [TurtleFix](https://github.com/krexizm/TurtleRemove-OracleVM): gets rid of the green turtle in VirtualBox on Windows
 - [krexizm-port](https://github.com/krexizm/krexizm-port): the code behind my website
 
-I mostly write TypeScript, Go, Rust, C++, C# and Python.
+I write C++, C#, Go, JavaScript, PHP, Python, Rust and TypeScript.
 
 [krexizm.cc](https://krexizm.cc) · [me@krexizm.cc](mailto:me@krexizm.cc) · [instagram](https://instagram.com/krexizm) · [twitter](https://twitter.com/Krex381)
