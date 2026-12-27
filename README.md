@@ -115,7 +115,7 @@ A passionate **Junior Full Stack Developer**.
     <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=krexizm&show_icons=true&locale=en&layout=compact&theme=github_dark&hide_border=true" alt="Krexizm's most used languages" />
   </a>
   <br />
-  <img src="https://streak-stats.demolab.com/?user=krexizm&theme=github-dark-blue&hide_border=true" alt="Krexizm's GitHub contribution streak" />
+  <a href="https://github.com/krexizm/krexizm/actions/workflows/streak-stats.yml"><img src="./profile/streak.svg" alt="Krexizm's GitHub contribution streak" /></a>
 </div>
 
 <div align="center">
