@@ -15,8 +15,8 @@
   </p>
 
   <p>
-    <a href="https://krexizm.cc"><img src="https://img.shields.io/badge/Portfolio-krexizm.cc-161B22?style=for-the-badge&logo=firefoxbrowser&logoColor=58A6FF" alt="Portfolio" /></a>
-    <a href="mailto:krex@krexizm.cc"><img src="https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=maildotru&logoColor=58A6FF" alt="Email" /></a>
+    <a href="https://krexizm.cc"><img src="./assets/portfolio-badge.svg" alt="Portfolio — krexizm.cc" height="36" /></a>
+    <a href="mailto:me@krexizm.cc"><img src="./assets/email-badge.svg" alt="Email — Contact" height="36" /></a>
   </p>
 </div>
 
@@ -31,7 +31,7 @@ A passionate **Junior Full Stack Developer**.
 | 🔭 **Currently working on** | Nothing |
 | 🌱 **Currently learning** | Assembly |
 | 💬 **Ask me about** | Software engineering focused on backend infrastructure, developer tooling, AI systems and security. |
-| 📫 **Email** | [krex@krexizm.cc](mailto:krex@krexizm.cc) |
+| 📫 **Email** | [me@krexizm.cc](mailto:me@krexizm.cc) |
 | 👨‍💻 **Portfolio** | [krexizm.cc](https://krexizm.cc) |
 
 ## 🌐 Connect
